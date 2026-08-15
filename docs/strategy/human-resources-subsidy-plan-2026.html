@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PRIMECHANGE 人材育成 補助金・助成金 活用計画（最強版）</title>
+<style>
+:root{
+  --coral:#c23b3a; --coral-d:#9e2b2a; --coral-t:#fbeceb; --coral-t2:#fdf5f4;
+  --ink:#232a31; --muted:#6b7681; --line:#e7e3e0; --paper:#fff; --bg:#f4f1ee; --soft:#faf8f6;
+  --amber:#b5751a; --amber-t:#fdf6e7; --green:#1f7a4d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased}
+.page{max-width:1120px;margin:28px auto;background:var(--paper);border-radius:16px;overflow:hidden;
+  box-shadow:0 10px 44px rgba(60,30,28,.12)}
+.hero{position:relative;overflow:hidden;padding:56px 64px 46px;color:#fff;
+  background:linear-gradient(135deg,#c23b3a 0%,#a72e2d 60%,#8f2726 100%)}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:64px solid rgba(255,255,255,.08);
+  border-radius:50%;right:-120px;top:-160px}
+.hero .badge{display:inline-block;padding:.4em 1em;border:1px solid rgba(255,255,255,.5);border-radius:999px;
+  font-size:.74rem;font-weight:700;letter-spacing:.14em}
+.hero h1{max-width:860px;margin:.6em 0 .4em;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.4;letter-spacing:.01em}
+.hero .sub{max-width:800px;margin:0;color:#ffe6e4;font-size:.96rem;line-height:1.7}
+.layout{display:grid;grid-template-columns:262px minmax(0,1fr);gap:0}
+.toc{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:34px 20px;
+  border-right:1px solid var(--line);background:var(--coral-t2)}
+.toc strong{display:block;margin-bottom:1em;color:var(--coral-d);font-size:.78rem;letter-spacing:.16em}
+.toc a{display:block;padding:.46em .7em;margin:.1em 0;border-left:3px solid transparent;border-radius:0 6px 6px 0;
+  color:#5a5148;text-decoration:none;font-size:.82rem;line-height:1.5}
+.toc a:hover{border-left-color:var(--coral);background:#fff;color:var(--coral-d)}
+main{min-width:0;padding:46px 60px 90px}
+h2{margin:2.9em 0 1em;padding:.6em .9em;border-left:8px solid var(--coral);border-radius:0 10px 10px 0;
+  background:linear-gradient(90deg,var(--coral-t),#fff);color:var(--coral-d);font-size:1.42rem;line-height:1.45;scroll-margin-top:16px}
+main>h2:first-of-type{margin-top:.2em}
+h3{margin:2em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--coral-t);
+  color:var(--coral-d);font-size:1.14rem;scroll-margin-top:16px}
+h4{margin:1.4em 0 .4em;color:var(--ink);font-size:1rem}
+p{margin:.85em 0}
+strong{color:var(--coral-d);font-weight:700}
+a{color:var(--coral);text-underline-offset:3px;overflow-wrap:anywhere}
+ul,ol{padding-left:1.5em;margin:.7em 0}
+li{margin:.4em 0}
+li.task{list-style:none;margin-left:-1.3em}
+li.task input{width:1.05rem;height:1.05rem;accent-color:var(--coral);margin-right:.5em;vertical-align:-2px}
+blockquote{margin:1.5em 0;padding:1.05em 1.3em;border-left:5px solid var(--amber);border-radius:0 10px 10px 0;
+  background:var(--amber-t);color:#5c451c}
+blockquote p{margin:.3em 0}
+blockquote strong{color:#8a5a12}
+blockquote ul{margin:.4em 0}
+.tw{width:100%;overflow-x:auto;margin:1.3em 0 1.9em;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.7}
+thead{background:var(--coral);color:#fff}
+th,td{padding:.72em .9em;border-bottom:1px solid var(--line);border-right:1px solid var(--line);text-align:left;vertical-align:top}
+th{white-space:nowrap;font-weight:700;border-color:rgba(255,255,255,.25)}
+th:last-child,td:last-child{border-right:0}
+tbody tr:nth-child(even){background:var(--soft)}
+tbody tr:hover{background:var(--coral-t2)}
+code{padding:.12em .4em;border-radius:5px;background:#f0ebe8;color:#8f2726;font-size:.86em;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+hr{border:0;border-top:1px solid var(--line);margin:2.6em 0}
+.footer{padding:26px 60px;border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:.78rem}
+.top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:0;border-radius:50%;
+  background:var(--coral);color:#fff;font-size:1.1rem;box-shadow:0 4px 14px rgba(0,0,0,.24);cursor:pointer;z-index:9}
+@media(max-width:860px){
+  .page{margin:0;border-radius:0}
+  .hero{padding:38px 24px 32px}
+  .layout{display:block}
+  .toc{position:relative;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:22px 24px}
+  main{padding:30px 24px 70px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <span class="badge">社内検討用資料 ・ 取扱注意</span>
+    <h1>PRIMECHANGE 人材育成 補助金・助成金 活用計画（最強版）</h1>
+    <p class="sub">国・東京都・品川区の人材育成関連助成制度 ／ 作成 2026-08-15 ／ 株式会社PRIME CHANGE</p>
+  </header>
+  <div class="layout">
+    <nav class="toc">
+      <strong>目次</strong>
+      <a href="#s1">1. 結論</a>
+<a href="#s2">2. 会社の前提条件と適格性</a>
+<a href="#s3">3. 最重要の論点</a>
+<a href="#s4">4. 制度一覧</a>
+<a href="#s5">5. PRIMECHANGE向け推奨研修</a>
+<a href="#s6">6. 概算シミュレーション</a>
+<a href="#s7">7. 推奨する組み立て（優先順位つき）</a>
+<a href="#s8">8. 第一弾の推奨パッケージ</a>
+<a href="#s9">9. 申請スケジュール</a>
+<a href="#s10">10. 申請手順（国の助成金・共通の流れ）</a>
+<a href="#s11">11. 必要書類・証拠管理</a>
+<a href="#s12">12. 申請統制と対象者管理</a>
+<a href="#s13">13. 主な不支給リスクと予防策</a>
+<a href="#s14">14. 未確定事項と照会内容</a>
+<a href="#s15">15. 直近の実行タスク</a>
+<a href="#s16">16. 公式資料・問い合わせ先</a>
+<a href="#s17">17. 更新履歴・統合元</a>
+    </nav>
+    <main>
+      <p>作成日: 2026-08-15 ／ 対象会社: 株式会社PRIME CHANGE 対象制度: 国・東京都・品川区の人材育成関連助成制度 ステータス: 社内検討用マスター（申請・契約前に「14. 未確定事項と照会内容」の解消と所管窓口への個別確認が必要）</p>
+<blockquote><p><strong>取扱注意</strong>: 本書には資本金・従業員構成などの会社情報を含みます。<code>.gitignore</code> の allowlist には追加せず、Git 未追跡・非公開のまま管理してください。</p></blockquote>
+<blockquote><p><strong>本書の位置づけ</strong>: 2026-08-15 に並行作成された以下4資料（および原典）を統合し、同日時点の公式情報で主要条件を再確認した<strong>唯一のマスター資料</strong>です。今後の更新は本書に一元化し、統合元はアーカイブ扱いとします。</p><ul><li><code>docs/strategy/20260815_人材育成助成金_調査まとめ.md</code>（国＋都＋区の一次調査）</li><li><code>docs/strategy/20260815_人材育成助成金_統合最新版.md</code>（実行順序・概算・法改正反映）</li><li><code>docs/strategy/20260815_人材育成助成金_活用計画_統合版.md</code>（制度詳細・戦略的組み立て）</li><li><code>docs/strategy/20260815_人材育成助成金_最強版.md</code>（経営サマリー・カリキュラム・90日計画・申請統制）</li><li>原典: <code>~/Documents/New project/primechange_human_resources_development_subsidy_plan.md</code>（国の助成金 活用提案）</li></ul></blockquote>
+<hr>
+<h2 id="s1">1. 結論</h2>
+<h3>1.1 要点3行</h3>
+<ol><li><strong>国・東京都・品川区の3層を、対象者・研修時間・経費で使い分ける。</strong> 3時間以上10時間未満は東京都、10時間以上は国を基本候補とするが、時間を分けるだけで併給可能になるとは限らない。同一研修・時間・経費を分離し、申請前に両窓口へ確認する。</li><li><strong>東京都・品川区・国には大きな制度上限があるが、合算受給額は現時点で未確定。</strong> 対象者数、研修費、勤務地、品川区の日本人・外国人枠の関係、国と都の併給制限を確認した後に受給見込額を確定する。</li><li><strong>成否の最大分岐点はアルバイト600名の雇用保険加入状況</strong>（週20時間以上が何名か）。これが国の制度の適用範囲を決める。着手前に最優先で確定する。</li></ol>
+<h3>1.2 使い分けの順序</h3>
+<ol><li><strong>東京都・事業内スキルアップ助成金</strong>: 3時間以上10時間未満の自社研修</li><li><strong>東京都・DXリスキリング助成金</strong>: AI・データ活用・業務システム運用などの外部研修</li><li><strong>品川区・人材スキルアップ支援事業助成</strong>: 東京都制度の交付確定後に上乗せ申請</li><li><strong>国・人材開発支援助成金（人材育成支援コース）</strong>: 雇用保険被保険者への10時間以上の職務関連訓練</li><li><strong>国・人への投資促進コース（定額制訓練）</strong>: 全社・職種別の定額制eラーニング</li><li><strong>国・有期実習型訓練／キャリアアップ助成金</strong>: 正社員転換予定者</li><li><strong>国・事業展開等リスキリング支援コース</strong>: 新規事業や人材育成計画に基づくリスキリング</li></ol>
+<h3>1.3 推奨方針 — 研修を4系統に分ける</h3>
+<div class="tw"><table><thead><tr><th>系統</th><th>対象</th><th>研修設計</th><th>第一候補制度</th></tr></thead><tbody><tr><td><strong>A：現場標準化</strong></td><td>都内勤務の現場スタッフ</td><td>3時間以上10時間未満</td><td>東京都・事業内スキルアップ＋品川区上乗せ</td></tr><tr><td><strong>B：責任者・専門人材</strong></td><td>雇用保険加入者</td><td>10時間以上のOFF-JT</td><td>国・人材育成支援コース</td></tr><tr><td><strong>C：DX・全社教育</strong></td><td>管理部・管理職・全社員</td><td>DX研修／定額制eラーニング</td><td>東京都・DX／国・人への投資促進</td></tr><tr><td><strong>D：登用・定着</strong></td><td>正社員転換候補者</td><td>OFF-JT＋OJT＋転換</td><td>有期実習型訓練＋キャリアアップ助成金</td></tr></tbody></table></div>
+<h3>1.4 総受給見込み額を確定させる4点（最大の経営上の分岐）</h3>
+<ul><li>アルバイト600名のうち、雇用保険被保険者が何名か</li><li>都内事業所に常時勤務する従業員が何名か</li><li>外国人従業員が何名か</li><li>正社員転換を実際に行う候補者が何名か</li></ul>
+<p>この4点が確定するまで、国・都・区を合算した「総受給見込み額」は確定しない。</p>
+<p>第一弾は、自社で実施できる現場責任者・清掃品質・安全衛生研修を東京都制度で設計する。並行して雇用保険加入状況を集計し、国の制度を利用できる対象者を確定する。</p>
+<hr>
+<h2 id="s2">2. 会社の前提条件と適格性</h2>
+<h3>2.1 会社情報（2026-08-15 時点）</h3>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>本社所在地</td><td>東京都品川区</td></tr><tr><td>資本金</td><td>100万円</td></tr><tr><td>従業員</td><td>正社員 約100名 ／ アルバイト 約600名（計 約700名）</td></tr><tr><td>主な事業</td><td>ホテル清掃を中心とする人材サービス、ホテル運営支援</td></tr><tr><td>主な稼働地域</td><td>東京・神奈川・千葉・愛知・福岡</td></tr></tbody></table></div>
+<h3>2.2 適格性の判定結果</h3>
+<div class="tw"><table><thead><tr><th>判定項目</th><th>結果</th><th>根拠・注意</th></tr></thead><tbody><tr><td>中小企業区分</td><td><strong>該当見込み</strong></td><td>サービス業の基準は「資本金5,000万円以下 <strong>または</strong> 常時使用する従業員100人以下」。資本金100万円という前提では資本金要件を満たすが、資本関係や除外要件の確認後に確定する</td></tr><tr><td>みなし大企業</td><td><strong>要確認</strong></td><td>中小企業判定が資本金要件のみに依存するため、大企業の出資比率次第で「みなし大企業」に該当すると全コースの助成率が大企業扱いに下がる。資本関係の確認が事実上の必須チェック</td></tr><tr><td>各種滞納の除外要件</td><td><strong>要確認</strong></td><td>労働保険料、法人事業税・法人住民税等の滞納があると不支給。事前に納付状況を確認</td></tr><tr><td>東京しごと財団 各助成金</td><td><strong>対象</strong></td><td>都内に本社があること</td></tr><tr><td>品川区 人材スキルアップ支援事業助成</td><td><strong>対象</strong></td><td>区内に本社または主たる事業所があり、東京都制度の交付が確定していること</td></tr><tr><td>小規模企業者</td><td>非該当</td><td>サービス業は従業員5人以下が基準</td></tr><tr><td>非正規雇用労働者受講加算</td><td><strong>適用見込み</strong></td><td>要件は「助成対象受講者の2割以上が非正規」。アルバイト600/700名＝約86%で大幅にクリア。事業外スキルアップの助成率が 1/2 → <strong>2/3</strong> に上がる</td></tr></tbody></table></div>
+<hr>
+<h2 id="s3">3. 最重要の論点</h2>
+<h3>3.1 アルバイト600名の雇用保険加入状況（本件の成否を分ける最大の分岐点）</h3>
+<ul><li><strong>国の助成金（人材開発支援助成金）は、対象労働者が雇用保険被保険者であることが必須。</strong> 週の所定労働時間が20時間未満のアルバイトは雇用保険に加入できないため、助成対象外となる。ホテル清掃の短時間シフト勤務者が多い場合、600名の大半が国の制度では使えない可能性がある。</li><li>アルバイト600名について次を集計する: 雇用保険加入者数／週所定労働時間20時間以上の人数／雇用契約期間／所属事業所と勤務地／正社員転換予定の有無。</li></ul>
+<h3>3.2 東京都制度の対象者要件</h3>
+<ul><li>東京都・事業内スキルアップ助成金の公式要件は「申請企業の従業員」「常時勤務する事業所が都内」「研修時間の8割以上を受講」であり、<strong>雇用保険被保険者要件は明示されていない</strong>。</li><li>短時間アルバイトを含められる可能性があるが、雇用契約・勤務実態ごとの判断があり得るため、申請前に東京しごと財団（03-5211-0391）へ確認する。雇用保険要件がない場合でも、都内事業所勤務、従業員性、受講率等の全要件を満たす者だけが対象候補となる。</li></ul>
+<h3>3.3 外国人従業員数</h3>
+<ul><li>品川区の上乗せは、外国人従業員を対象とする研修だと助成率2/5・上限60万円と日本人（1/5・30万円）の倍。</li><li>次を確認する: 外国人従業員の人数／都内事業所に常時勤務する人数／在留カード等を提出できる人数／日本語・接遇・安全衛生・リーダー育成研修のニーズ。</li></ul>
+<h3>着手時に最初に行う2点</h3>
+<ol><li>社内で「週所定労働時間20時間以上のアルバイトが何名か」を集計する</li><li>スキルアップ助成金事務局（<strong>03-5211-0391</strong>、平日9-17時／12-13時除く）に、週20時間未満のアルバイトを受講者に含められるかを確認する</li></ol>
+<h3>3.4 制度選択ルール（時間・対象者・目的の3軸）</h3>
+<p><strong>時間で振り分ける（一次判定）</strong></p>
+<div class="tw"><table><thead><tr><th>1研修の時間</th><th>原則の振り分け</th></tr></thead><tbody><tr><td>3時間以上10時間未満</td><td>東京都・事業内／事業外／DXリスキリング</td></tr><tr><td>10時間以上</td><td>国・人材開発支援助成金</td></tr></tbody></table></div>
+<p><strong>対象者で振り分ける</strong></p>
+<div class="tw"><table><thead><tr><th>対象者</th><th>主な候補</th></tr></thead><tbody><tr><td>都内事業所勤務の従業員</td><td>東京都制度</td></tr><tr><td>雇用保険被保険者</td><td>国・人材開発支援助成金</td></tr><tr><td>有期契約労働者等</td><td>国・人材育成支援コースの高い経費助成率（70〜85%）を検討</td></tr><tr><td>正社員転換予定の有期雇用者</td><td>有期実習型訓練、キャリアアップ助成金</td></tr><tr><td>外国人従業員</td><td>東京都制度＋品川区外国人上乗せを優先検討</td></tr></tbody></table></div>
+<p><strong>目的で振り分ける</strong></p>
+<ul><li>清掃品質・安全・接遇：事業内スキルアップまたは人材育成支援コース</li><li>Excel・AI・データ活用：DXリスキリングまたは人材育成支援コース</li><li>定額制eラーニング：人への投資促進コース</li><li>新規ホテル運営・外国人教育・DX新サービス：事業展開等リスキリング支援コース</li><li>正社員化：有期実習型訓練＋キャリアアップ助成金</li></ul>
+<hr>
+<h2 id="s4">4. 制度一覧</h2>
+<h3>4.1 一覧表</h3>
+<div class="tw"><table><thead><tr><th>制度</th><th>主な用途</th><th>主な助成内容</th><th>上限・注意点</th></tr></thead><tbody><tr><td>東京都・事業内スキルアップ</td><td>自社企画のOFF-JT</td><td>受講者数×時間×800円</td><td>事業外と合算して年150万円。自社講師型の対象可否・経費要件を申請前に確認</td></tr><tr><td>東京都・事業外スキルアップ</td><td>教育機関の公開研修</td><td>原則、対象経費の1/2（非正規受講加算で2/3）</td><td>1人1研修2.5万円、事業内と合算して年150万円</td></tr><tr><td>東京都・DXリスキリング</td><td>AI・データ・IT・DX研修</td><td>対象経費の3/4</td><td>1人1研修7.5万円、年100万円</td></tr><tr><td>品川区・都制度上乗せ</td><td>東京都制度への上乗せ</td><td>日本人1/5、外国人2/5、DX1/5</td><td>日本人30万円、外国人60万円、DX20万円</td></tr><tr><td>国・人材育成支援コース</td><td>10時間以上の職務関連OFF-JT</td><td>正社員45%、有期等70%＋賃金助成800円/人時</td><td>1事業所1年度1,000万円。加算要件あり</td></tr><tr><td>国・有期実習型訓練</td><td>OFF-JT＋OJT＋正社員化</td><td>経費75%＋賃金助成＋OJT10万円/人</td><td>転換方針と個別計画が必要</td></tr><tr><td>国・人への投資促進</td><td>定額制訓練、デジタル人材育成等</td><td>定額制訓練は中小企業60%が基本</td><td>1人1か月2万円等の上限。契約前に確認</td></tr><tr><td>国・事業展開等リスキリング</td><td>新規事業、人材育成計画に基づく訓練</td><td>高率の経費・賃金助成の可能性</td><td>2026年8月3日改正と経過措置に注意</td></tr><tr><td>国・キャリアアップ（正社員化）</td><td>有期・無期雇用者の正社員転換</td><td>有期→正規80万円／無期→正規40万円</td><td>年20人上限。年度・重点支援対象者等で変動</td></tr></tbody></table></div>
+<p>金額は2026-08-15時点の調査値であり、対象経費・企業区分・賃金要件・資格等手当要件・受講時間・申請年度などで変わる。</p>
+<h3>4.2 制度上の年間上限（受給見込額ではない）</h3>
+<div class="tw"><table><thead><tr><th>制度</th><th>年間上限</th><th>備考</th></tr></thead><tbody><tr><td>東京都・事業内＋事業外スキルアップ</td><td><strong>150万円</strong></td><td>合算での上限</td></tr><tr><td>東京都・DXリスキリング</td><td><strong>100万円</strong></td><td>別枠</td></tr><tr><td>品川区・上乗せ（日本人／外国人／DX）</td><td><strong>30／60／20万円</strong></td><td>財団助成額の1/5・2/5・1/5</td></tr><tr><td>国・人材開発支援助成金</td><td><strong>1,000万円</strong></td><td>1事業所1年度</td></tr><tr><td>国・キャリアアップ（正社員化）</td><td><strong>単純最大試算1,600万円</strong></td><td>80万円×20人の機械的計算。対象者区分・重点支援要件・転換要件等で変動</td></tr></tbody></table></div>
+<blockquote><p>上表は各制度の上限を並べたものであり、単純合算した金額を受給できるという意味ではない。特に品川区の日本人30万円枠と外国人60万円枠の関係は未確認である。外国人向け研修は有力候補だが、対象者・研修内容・計算方法を区へ確認してから申請額を算定する。</p></blockquote>
+<h3>4.3 制度別の詳細</h3>
+<h4>① 東京都・事業内スキルアップ助成金（自社研修）</h4>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>助成額</td><td><strong>受講者数 × 研修時間数 × 800円</strong>。自社講師型でも利用可能性があるが、対象研修・経費・実施体制を申請前に確認する</td></tr><tr><td>上限</td><td>事業外と合算で 1企業あたり150万円／年。複数回申請可</td></tr><tr><td>対象研修</td><td>集合研修（同時双方向オンライン可）。専門的な技能・知識の習得・向上、または専門資格の取得が目的であること</td></tr><tr><td>研修時間</td><td><strong>3時間以上10時間未満</strong></td></tr><tr><td>受講者</td><td>2名以上が総研修時間の8割以上を受講</td></tr><tr><td>受付期間</td><td>令和8年3月1日 〜 令和9年2月28日</td></tr><tr><td>申請期限</td><td>研修開始予定日の<strong>1か月前</strong>まで</td></tr><tr><td>申請方法</td><td>紙申請 または Jグランツ（電子申請・推奨、gBizIDプライム必要）</td></tr></tbody></table></div>
+<h4>② 東京都・事業外スキルアップ助成金（外部の公開研修）</h4>
+<div class="tw"><table><thead><tr><th>企業区分</th><th>助成率</th><th>1人1研修あたり上限</th></tr></thead><tbody><tr><td>中小企業等</td><td>対象経費の 1/2</td><td>25,000円</td></tr><tr><td><strong>非正規雇用労働者受講加算</strong>（非正規2割以上）</td><td>対象経費の <strong>2/3</strong></td><td>25,000円</td></tr></tbody></table></div>
+<ul><li>対象研修: 教育機関が計画した既存の公開研修（集合研修・eラーニング・双方向オンライン）</li><li>研修時間: <strong>3時間以上10時間未満</strong>、8割以上受講</li><li>実施期間: 令和8年4月1日〜令和9年3月31日に開始し、令和9年8月31日までに終了</li><li>申請企業が全額負担し、業務命令として実施すること</li><li>受付期間・申請期限は事業内と同じ</li></ul>
+<h4>③ 東京都・DXリスキリング助成金</h4>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>助成率</td><td>対象経費の <strong>3/4</strong></td></tr><tr><td>上限</td><td>75,000円／人・研修、1企業あたり <strong>100万円</strong>／年。複数回申請可</td></tr><tr><td>対象研修</td><td>DX関連（AI・データ活用、業務改善ツール導入、ITスキル習得等）。レディメイド研修（既存公開研修・eラーニング）／オーダーメイド研修（教育機関への委託）</td></tr><tr><td>研修時間</td><td>3時間以上10時間未満、8割以上受講</td></tr><tr><td>受付期間</td><td>令和8年3月1日 〜 令和9年2月28日（研修開始1か月前まで）</td></tr></tbody></table></div>
+<h4>④ 品川区・人材スキルアップ支援事業助成（上乗せ）</h4>
+<div class="tw"><table><thead><tr><th>助成の種類</th><th>上限額</th><th>助成率</th></tr></thead><tbody><tr><td>事業内・事業外スキルアップ（日本人従業員）</td><td>30万円</td><td>財団助成額の 1/5</td></tr><tr><td>事業内・事業外スキルアップ（外国人従業員）</td><td>60万円</td><td>財団助成額の 2/5</td></tr><tr><td>DXリスキリング</td><td>20万円</td><td>財団助成額の 1/5</td></tr><tr><td>育業中スキルアップ</td><td>20万円</td><td>財団助成額の 1/5</td></tr></tbody></table></div>
+<ul><li><strong>前提</strong>: 東京しごと財団の当該事業へ申請し、助成金の交付が確定していること</li><li>対象経費・研修内容の基準は東京しごと財団の基準に準じる</li><li>申請期間: <strong>令和8年5月7日 〜 令和9年2月26日 17:00</strong></li><li>申請方法: 原則オンライン（品川区電子申請サービス）。書類提出も可</li><li>上限額到達まで複数回申請可</li></ul>
+<h4>⑤ 国・人材開発支援助成金（人材育成支援コース）</h4>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容（中小企業）</th></tr></thead><tbody><tr><td>経費助成</td><td>正社員 <strong>45%</strong>（賃金要件・資格等手当要件を満たすと +15% → <strong>60%</strong>）／有期契約労働者等 <strong>70%</strong>（+15% → <strong>85%</strong>）</td></tr><tr><td>賃金助成</td><td>OFF-JT <strong>800円／人・時間</strong>（要件充足で +200円 → 1,000円）</td></tr><tr><td>経費助成の上限</td><td>1人1訓練あたり：10〜100時間未満で15万円／100〜200時間未満で30万円／200時間以上で50万円</td></tr><tr><td>事業所あたり上限</td><td>1事業所1年度 <strong>1,000万円</strong></td></tr><tr><td>訓練時間</td><td>OFF-JT <strong>10時間以上</strong></td></tr><tr><td>対象労働者</td><td><strong>雇用保険被保険者</strong>（週20時間未満は対象外）</td></tr></tbody></table></div>
+<p>令和8年4月から <strong>中高年齢者実習型訓練（45歳以上対象、OJT＋OFF-JT、経費60〜75%）</strong> が新設。</p>
+<p><strong>手続きの流れ</strong></p>
+<ol><li>事業内職業能力開発計画の作成 ＋ 職業能力開発推進者の選任（助成金全体の前提要件）</li><li><strong>訓練計画届の提出＝訓練開始日の6か月前〜1か月前</strong>（雇用関係助成金ポータルで電子申請、GビズIDプライム必要）</li><li>訓練の実施</li><li><strong>支給申請＝訓練終了日の翌日から2か月以内</strong></li></ol>
+<p>※ 令和7年度改正により、計画届提出時の確認・受理行為は廃止され、支給・不支給の審査は支給申請時に一括して行われる。</p>
+<h4>⑥ 国・有期実習型訓練 ※正社員転換予定者向け</h4>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容（中小企業）</th></tr></thead><tbody><tr><td>位置づけ</td><td>OFF-JT＋現場OJTを組み合わせ、訓練終了後に<strong>正社員へ転換</strong>することを前提とした訓練メニュー</td></tr><tr><td>経費助成</td><td><strong>75%</strong></td></tr><tr><td>賃金助成</td><td>1人1時間 <strong>800円</strong></td></tr><tr><td>OJT実施助成</td><td>1人 <strong>10万円</strong></td></tr><tr><td>加算</td><td>賃上げ等の要件を満たした場合は加算の可能性あり</td></tr><tr><td>訓練例</td><td>OFF-JT: 接客・品質管理・リーダー研修／OJT: インスペクション・シフト管理・スタッフ指導 → 終了後に正社員転換</td></tr><tr><td>注意</td><td>正社員転換を実施しないと高率助成を受けられない可能性がある。転換方針が未確定の対象者は通常の人材育成訓練へ振り分ける</td></tr></tbody></table></div>
+<ul><li>「キャリアアップ助成金・正社員化コース」との併用・調整は、計画提出前に東京労働局へ確認する。</li></ul>
+<h4>⑦ 国・人への投資促進コース ※全社eラーニング向け</h4>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>主なメニュー</td><td>デジタル人材育成、<strong>定額制訓練（サブスク型eラーニング）</strong>、自発的訓練支援</td></tr><tr><td>定額制訓練の助成</td><td>対象利用料の <strong>60%</strong>（1人1か月2万円などの上限あり）</td></tr><tr><td>令和8年度の追加</td><td>新規採用助成・職務代行助成を追加</td></tr><tr><td>運用要件</td><td>受講日時・進捗・修了状況を管理／出力できる研修サービスを選ぶこと。契約開始日の原則1か月前までに計画届を提出</td></tr></tbody></table></div>
+<blockquote><p><strong>令和8年度限りとの情報あり／要確認</strong>: 「人への投資促進コース」「事業展開等リスキリング支援コース」の存続年度は品川労働局へ要確認。</p></blockquote>
+<h4>⑧ 国・事業展開等リスキリング支援コース ※新規事業向け</h4>
+<ul><li>令和8年度から社内の人材育成計画に基づく訓練まで対象拡大。設備投資加算を新設。</li><li>新規のホテル運営支援・外国人教育・DX関連サービスなどを本格開始する場合に検討。</li><li><strong>2026年8月3日の様式改正と経過措置</strong>に注意。</li></ul>
+<h4>⑨ 国・キャリアアップ助成金（正社員化コース）</h4>
+<div class="tw"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>支給額</td><td>有期→正規 <strong>80万円</strong>／無期→正規 <strong>40万円</strong>（中小企業・重点支援対象者）</td></tr><tr><td>人数上限</td><td><strong>1事業所1年度 20人まで</strong></td></tr><tr><td>要件</td><td>転換後の労働者が社会保険被保険者であること</td></tr><tr><td>令和8年度の改正</td><td>転換等に係る情報を自社サイトまたは「しょくばらぼ」に公表した場合、<strong>20万円加算</strong>（新設）</td></tr></tbody></table></div>
+<hr>
+<h2 id="s5">5. PRIMECHANGE向け推奨研修</h2>
+<h3>5.1 対象者別の推奨プラン（早見表）</h3>
+<div class="tw"><table><thead><tr><th>対象</th><th>推奨研修テーマ</th><th>推奨制度</th><th>中小企業の主な助成内容</th></tr></thead><tbody><tr><td>現場責任者・候補者</td><td>品質、人員配置、原価、顧客対応、部下育成</td><td>国・人材育成支援コース／都・事業内</td><td>経費45%＋賃金800円/人時（都は人数×時間×800円）</td></tr><tr><td>管理部</td><td>労務、採用、外国人雇用、管理会計、Excel・DX</td><td>国・人材育成支援コース／都・DXリスキリング</td><td>経費45〜75%＋賃金800円/人時</td></tr><tr><td>雇用保険加入のアルバイト・契約社員（有期）</td><td>清掃技能、接客、日本語、リーダー育成</td><td>国・人材育成支援コース</td><td>経費<strong>70%</strong>＋賃金800円/人時</td></tr><tr><td>正社員転換予定者</td><td>OFF-JT＋現場OJT＋正社員転換</td><td>有期実習型訓練＋キャリアアップ助成金</td><td>経費<strong>75%</strong>＋賃金助成＋OJT10万円/人</td></tr><tr><td>全社（職種・階層別）</td><td>eラーニング（コンプラ・接客・IT・情報セキュリティ）</td><td>人への投資促進コース（定額制訓練）</td><td>対象利用料の<strong>60%</strong></td></tr><tr><td>新規事業担当</td><td>ホテル運営、外国人教育、DXなど</td><td>事業展開等リスキリング支援コース</td><td>計画内容により高率助成の可能性</td></tr></tbody></table></div>
+<h3>5.2 第一優先：現場責任者・清掃品質研修</h3>
+<p>既存の人事評価制度にある5領域20項目（<code>hr-system/</code>、<code>docs/hr-evaluation/システム設計書_v1.md</code>）を研修体系の骨格として利用し、<strong>評価スコアの低い領域を研修テーマにする</strong>設計にすれば、助成金の申請資料としても論理が通る。</p>
+<p><strong>対象</strong>: 現場責任者・副責任者／責任者候補／雇用保険加入済みのリーダー候補／（東京都制度では要件を満たす都内勤務の短時間アルバイトも候補）</p>
+<p><strong>研修内容</strong>: 客室清掃の品質基準とインスペクション／清掃不備・クレームの原因分析／安全衛生と事故防止／シフト作成と適正人員配置／1室当たり作業時間・原価・生産性の管理／ホテル担当者への報告・折衝・改善提案／外国人・アルバイトスタッフへの指導／ハラスメント・労務管理・部下育成／現場改善計画の作成と発表</p>
+<p><strong>制度別の設計</strong></p>
+<div class="tw"><table><thead><tr><th>設計</th><th>利用候補</th></tr></thead><tbody><tr><td>3時間×3回＝9時間、自社講師、2名以上</td><td>東京都・事業内スキルアップ</td></tr><tr><td>10〜30時間、外部OFF-JT</td><td>国・人材育成支援コース</td></tr><tr><td>外国人向け日本語・接遇・安全衛生</td><td>東京都制度＋品川区外国人上乗せ</td></tr></tbody></table></div>
+<h3>5.3 管理部・管理職研修</h3>
+<p>Excel・Power Query・データ集計／勤怠・シフトデータ分析／採用単価・離職率・人員充足率の分析／給与・社会保険・労務管理／外国人雇用と在留資格管理／生成AIによる文書・マニュアル作成／管理会計・予算・原価管理／評価面談・ハラスメント・部下育成</p>
+<p>短時間の公開研修は東京都・事業外スキルアップ、DX分野はDXリスキリング、10時間以上の体系的研修は国の制度を優先候補とする。</p>
+<h3>5.4 全社eラーニング</h3>
+<div class="tw"><table><thead><tr><th>対象</th><th>必須講座例</th></tr></thead><tbody><tr><td>全社員</td><td>コンプライアンス、接客、情報セキュリティ</td></tr><tr><td>現場</td><td>品質管理、業務報告、安全衛生、スタッフ指導</td></tr><tr><td>管理部</td><td>Excel、労務、データ分析、生成AI</td></tr><tr><td>管理職</td><td>評価、面談、ハラスメント、マネジメント</td></tr></tbody></table></div>
+<p>受講日時・進捗・修了状況を出力できるサービスを選ぶ。契約・申込み・利用開始前に計画届の期限と対象経費を確認する。</p>
+<h3>5.5 正社員転換候補者</h3>
+<p>OFF-JT（接客・品質管理・リーダー研修）＋OJT（インスペクション・シフト管理・スタッフ指導）→ 訓練終了後に正社員へ転換。正社員化の経営方針が確定している対象者のみ有期実習型訓練＋キャリアアップ助成金を検討し、転換未確定者は通常の人材育成訓練へ振り分ける。</p>
+<p>要件定義書の目的「定着リスクの早期検知」「適材適所の登用」（<code>docs/requirements.md</code>）と接続させ、<strong>評価上位者から段階的に正社員化する</strong>設計にすれば、制度・システム・助成金が一本の線でつながる。</p>
+<h3>5.6 研修体系（4層）</h3>
+<p>既存の5領域20項目評価（<code>hr-system/</code>、<code>docs/hr-evaluation/システム設計書_v1.md</code>）を研修前後に実施し、「低スコア領域 → 研修 → 再評価 → 配置・登用」を一連の育成サイクルとして記録する。</p>
+<ul><li><strong>第1層：全社員共通</strong> — 清掃品質基準／安全衛生・事故防止／接客・業務報告／コンプライアンス／情報セキュリティ</li><li><strong>第2層：現場責任者・候補</strong> — インスペクション／不備・クレーム原因分析／シフト作成と適正人員配置／1室当たり作業時間・原価・生産性／ホテル担当者との折衝・改善提案／外国人・アルバイト指導／ハラスメント・労務・部下育成／改善計画の作成と発表</li><li><strong>第3層：管理部・管理職</strong> — Excel・Power Query・データ集計／勤怠・シフト分析／採用単価・離職率・人員充足率／給与・社会保険・労務管理／外国人雇用・在留資格管理／生成AIによる文書・マニュアル作成／管理会計・予算・原価管理／評価面談・マネジメント</li><li><strong>第4層：正社員転換候補</strong> — OFF-JT（品質・接客・リーダー研修）＋OJT（インスペクション・シフト・スタッフ指導）→ 要件を満たす形で正社員転換</li></ul>
+<h3>5.7 推奨カリキュラム案</h3>
+<p><strong>東京都向け 9時間コース（3時間×3回）</strong></p>
+<div class="tw"><table><thead><tr><th>回</th><th style="text-align:right">時間</th><th>内容</th><th>成果物</th></tr></thead><tbody><tr><td>第1回</td><td style="text-align:right">3時間</td><td>品質基準、インスペクション、不備分析</td><td>品質チェック結果</td></tr><tr><td>第2回</td><td style="text-align:right">3時間</td><td>安全衛生、接遇、報告</td><td>ケース演習記録</td></tr><tr><td>第3回</td><td style="text-align:right">3時間</td><td>改善提案、スタッフ指導</td><td>個人改善計画</td></tr></tbody></table></div>
+<p><strong>国向け 20時間コース</strong></p>
+<div class="tw"><table><thead><tr><th>単元</th><th style="text-align:right">時間</th><th>内容</th></tr></thead><tbody><tr><td>品質管理</td><td style="text-align:right">4時間</td><td>基準、検査、不備の再発防止</td></tr><tr><td>人員・生産性</td><td style="text-align:right">4時間</td><td>シフト、工数、原価</td></tr><tr><td>顧客対応</td><td style="text-align:right">3時間</td><td>報告、折衝、クレーム対応</td></tr><tr><td>労務・安全</td><td style="text-align:right">3時間</td><td>労務基礎、安全、ハラスメント</td></tr><tr><td>部下育成</td><td style="text-align:right">3時間</td><td>指示、フィードバック、多文化対応</td></tr><tr><td>改善計画</td><td style="text-align:right">3時間</td><td>課題分析、計画作成、発表</td></tr></tbody></table></div>
+<p>通常業務と明確に区分したOFF-JTとして実施し、時間割・出席・教材・試験・成果物を保存する。</p>
+<hr>
+<h2 id="s6">6. 概算シミュレーション</h2>
+<h3>6.1 東京都・事業内スキルアップ（★最優先で申請準備）</h3>
+<p>清掃品質・安全衛生研修を3時間×3回＝計9時間、自社講師で100名に実施する場合：</p>
+<ul><li>100名 × 9時間 × 800円 ＝ <strong>72万円</strong></li><li>内容の異なる研修をもう1本実施：合計 <strong>144万円</strong>（上限150万円にほぼ到達）</li><li>品川区の日本人従業員上乗せ 1/5：144万円 × 1/5 ＝ <strong>約28.8万円</strong></li><li><strong>合計参考試算：約172.8万円</strong></li></ul>
+<blockquote><p>この試算は、100名全員が対象要件と受講率を満たし、2本の研修が別研修として認められ、東京都144万円の交付が確定し、さらに品川区の日本人枠が適用される場合の機械的計算である。現時点の受給見込額ではない。</p></blockquote>
+<h3>6.2 国・人材育成支援コース（正社員）</h3>
+<p>正社員10名、20時間、研修費合計100万円の場合：</p>
+<ul><li>経費助成：100万円 × 45% ＝ <strong>45万円</strong></li><li>賃金助成：10名 × 20時間 × 800円 ＝ <strong>16万円</strong></li><li><strong>合計概算：61万円</strong></li></ul>
+<h3>6.3 国・人材育成支援コース（有期雇用）</h3>
+<p>有期雇用者30名、20時間、受講料1人3万円の場合：</p>
+<ul><li>経費助成：30名 × 3万円 × 70% ＝ <strong>63万円</strong></li><li>賃金助成：30名 × 20時間 × 800円 ＝ <strong>48万円</strong></li><li><strong>合計概算：約111万円</strong></li></ul>
+<h3>6.4 キャリアアップ助成金（正社員化）— 金額的な最大ポテンシャル</h3>
+<p>有期→正規80万円×20人＝<strong>1,600万円</strong>は、単価と人数上限を掛けた単純最大試算である。対象者区分、重点支援要件、就業規則、賃金、社会保険、転換前後の条件等を全員が満たす場合に限られるため、受給見込額として予算計上しない。正社員化は助成金より先に経営上の必要性を判断する。</p>
+<blockquote><p>いずれの試算も、1人当たり経費上限・出席状況・所定労働時間・対象経費・賃金支払い・加算要件などにより実支給額は変動する。</p></blockquote>
+<hr>
+<h2 id="s7">7. 推奨する組み立て（優先順位つき）</h2>
+<div class="tw"><table><thead><tr><th>優先</th><th>施策</th><th>理由</th></tr></thead><tbody><tr><td>★1</td><td>東京都・事業内スキルアップ助成金</td><td>自社企画研修と相性がよい。対象者・研修内容・実施体制を確認し、最優先で申請準備する</td></tr><tr><td>★2</td><td>東京都・DXリスキリング助成金</td><td>3/4補助。構築中の hr-system の操作・データ活用研修を外部委託すれば費用の3/4が戻る（上限100万円＋品川区20万円）</td></tr><tr><td>★3</td><td>品川区・上乗せ助成</td><td>財団の交付確定が前提のため★1★2に自動的に付随する。外国人枠（2/5・60万円）を優先活用</td></tr><tr><td>★4</td><td>国・人材開発支援助成金 人材育成支援コース</td><td>金額規模が最大（年1,000万円枠）。有期雇用は70〜85%助成</td></tr><tr><td>★5</td><td>国・有期実習型訓練＋キャリアアップ助成金</td><td>育成の出口（正社員化・定着）とセットで設計。金額は対象者ごとの要件確認後に算定</td></tr></tbody></table></div>
+<h3>併給問題の整理 — 研修時間を一次判定に使い、最終的には窓口確認する</h3>
+<div class="tw"><table><thead><tr><th>研修時間</th><th>使う制度</th></tr></thead><tbody><tr><td><strong>3時間以上10時間未満</strong></td><td>東京都（事業内／事業外／DX）＋ 品川区上乗せ</td></tr><tr><td><strong>10時間以上</strong></td><td>国（人材育成支援コース／有期実習型訓練）</td></tr></tbody></table></div>
+<p>時間数は制度候補を振り分ける一次判定として利用する。時間を分けただけで併給可能になるわけではないため、<strong>同じ研修費用・同じ受講時間を複数制度へ重複申請しない</strong>よう、研修目的・カリキュラム・対象者・時間・契約・請求書を明確に分ける。最終的な併給可否は申請前に各窓口へ確認する。</p>
+<hr>
+<h2 id="s8">8. 第一弾の推奨パッケージ</h2>
+<h3>A. 東京都向け（3〜10時間未満・申請準備を優先）</h3>
+<ul><li>都内勤務者100名：清掃品質・安全衛生研修 9時間</li><li>現場責任者候補：人員配置・原価・部下育成研修 9時間</li><li>管理部：AI・データ活用の公開研修または委託研修（DXリスキリング）</li><li>外国人従業員：日本語・接遇・安全衛生研修（品川区外国人上乗せ）</li></ul>
+<h3>B. 国向け（10時間以上）</h3>
+<ul><li>現場責任者候補10名：20時間の責任者育成OFF-JT</li><li>管理部5名：20時間の労務・原価管理・DX研修</li><li>雇用保険加入アルバイト10〜30名：10〜20時間の品質・リーダー研修</li><li>正社員転換候補2〜5名：OFF-JT＋OJTの個別計画（有期実習型訓練）</li><li>全社eラーニング：申請・証拠管理体制を確立してから導入（定額制訓練）</li></ul>
+<p>各研修の対象者・時間・請求書・支払記録を分離し、同一経費・同一時間の重複申請を防ぐ。</p>
+<p>この構成により、以下を一体的な人材育成方針として説明できる。 現場品質の標準化 ／ 現場責任者の育成 ／ 管理部の生産性向上 ／ アルバイトの戦力化と定着 ／ 優秀な非正規スタッフの正社員化</p>
+<h3>8.3 90日実行計画</h3>
+<div class="tw"><table><thead><tr><th>期間</th><th>やること</th></tr></thead><tbody><tr><td><strong>0〜14日：適格性と母数の確定</strong></td><td>雇用保険加入者・週所定労働時間・勤務地・雇用形態を集計／外国人従業員数と勤務地を集計／正社員転換候補者を仮選定／大企業との資本関係・税・労働保険料の状況を確認／GビズIDプライムの取得状況を確認／3窓口へ未確定事項を照会</td></tr><tr><td><strong>15〜30日：研修と申請単位の確定</strong></td><td>9時間・20時間コースを確定／対象者・講師・会場・実施日・費用を分離／見積書・カリキュラム・時間割・講師経歴を取得／職業能力開発推進者を選任／事業内職業能力開発計画を作成・周知</td></tr><tr><td><strong>31〜60日：申請・証拠管理準備</strong></td><td>東京都分を研修開始1か月前までに申請／国分を訓練開始6か月前〜1か月前に届出／出席簿・受講ログ・理解度試験・成果物の様式を準備／研修別の契約・請求・支払コードを設定</td></tr><tr><td><strong>61〜90日：実施・監査</strong></td><td>計画どおり研修を実施／欠席・日程変更・対象者変更を即日記録／研修時間中の賃金支払いを確認／研修前後の評価を比較／支給申請資料を内部監査</td></tr></tbody></table></div>
+<hr>
+<h2 id="s9">9. 申請スケジュール</h2>
+<div class="tw"><table><thead><tr><th>時期</th><th>実施事項</th></tr></thead><tbody><tr><td><strong>直ちに</strong></td><td>雇用保険加入者・週20時間以上勤務者・外国人従業員を集計</td></tr><tr><td><strong>直ちに</strong></td><td><strong>GビズIDプライム</strong>の取得状況を確認。未取得なら申請（発行に日数がかかる）</td></tr><tr><td><strong>直ちに</strong></td><td>東京しごと財団・品川区・東京労働局へ未確定事項を照会</td></tr><tr><td>2026年8〜9月</td><td>対象者・カリキュラム・時間割・講師・見積りを確定</td></tr><tr><td>研修開始1か月前まで</td><td>東京都制度の交付申請</td></tr><tr><td>〜2026年10月</td><td>東京都分の1本目を申請（年度後半は予算上限で締め切られる場合がある）</td></tr><tr><td>訓練開始6か月前〜1か月前</td><td>国の訓練計画届を提出（事前に事業内職業能力開発計画の作成＋推進者選任）</td></tr><tr><td>研修期間中</td><td>出席・労働時間・賃金・受講ログ・成果物を保存</td></tr><tr><td>訓練終了後</td><td>国は原則、終了日の翌日から2か月以内に支給申請</td></tr><tr><td><strong>2027年2月26日 17:00</strong></td><td>品川区制度の申請期限（予算到達で早期終了あり）</td></tr><tr><td><strong>2027年2月28日</strong></td><td>東京都制度の交付申請受付期限（研修開始1か月前要件あり）</td></tr></tbody></table></div>
+<hr>
+<h2 id="s10">10. 申請手順（国の助成金・共通の流れ）</h2>
+<ol><li>対象者と雇用保険加入状況を確認する</li><li>研修会社からカリキュラム・時間割・見積書を取得する</li><li>職業能力開発推進者を選任する</li><li>事業内職業能力開発計画を作成し、従業員に周知する</li><li>原則、訓練開始日の6か月前から1か月前までに計画届を提出する</li><li>計画どおりに研修を実施し、出席記録等を保存する</li><li>会社名義で研修費用を全額支払う</li><li>原則、訓練終了日の翌日から2か月以内に支給申請する</li></ol>
+<p>電子申請には <strong>GビズID（プライム）</strong> が必要。</p>
+<hr>
+<h2 id="s11">11. 必要書類・証拠管理</h2>
+<ul><li>対象者一覧、所属、雇用形態、勤務地</li><li>雇用契約書、雇用保険被保険者番号</li><li>出勤簿、タイムカード、賃金台帳</li><li>事業内職業能力開発計画、職業能力開発推進者の選任記録</li><li>研修カリキュラム、時間割、講師経歴、教材</li><li>出席簿、eラーニング受講ログ</li><li>理解度試験、レポート、修了証、研修成果物</li><li>契約書、申込書、見積書、請求書</li><li>会社名義の振込記録、領収書</li><li>研修時間中も所定賃金を支払ったことが分かる資料</li><li>計画変更がある場合の変更届</li><li>国の支給申請では「受講料等の価格設定に関する疎明書（様式第28号）」（2026年5月14日以降）</li><li>2026年8月3日以降のeラーニング支給申請では改正後様式</li></ul>
+<hr>
+<h2 id="s12">12. 申請統制と対象者管理</h2>
+<h3>12.1 対象者管理表に入れる項目</h3>
+<p>氏名／社員番号／所属事業所・勤務地／管理部・現場の区分／正社員・契約社員・アルバイトの別／雇用保険加入の有無／入社日・契約期間／週所定労働時間／現在の役職・評価領域別スコア／受講予定研修・出席率・修了状況／正社員転換予定の有無／研修中の賃金支払い方法／（外国人の場合）在留資格・必要書類の有無</p>
+<h3>12.2 研修IDで一元管理する</h3>
+<p>各研修に一意のIDを付け、次を紐付ける。混在・重複申請・証拠不足を防ぐ要。</p>
+<ul><li>制度名、申請番号</li><li>対象者一覧</li><li>研修日・時間</li><li>カリキュラム・講師</li><li>契約・見積り・請求・支払い</li><li>出席・受講ログ・試験・修了証</li><li>計画変更履歴</li><li>支給申請期限・入金状況</li></ul>
+<hr>
+<h2 id="s13">13. 主な不支給リスクと予防策</h2>
+<div class="tw"><table><thead><tr><th>リスク</th><th>予防策</th></tr></thead><tbody><tr><td>研修開始後・期限後の申請</td><td>研修開始日から逆算し、社内期限を公式期限の10営業日前に設定</td></tr><tr><td>対象者要件不適合（国＝雇用保険被保険者等）</td><td>雇用保険・勤務地・雇用形態を申請前に照合</td></tr><tr><td>OFF-JTと通常業務の混在</td><td>会場・時間・指揮命令・教材を明確に分離</td></tr><tr><td>研修時間中の賃金未払い</td><td>勤怠・賃金台帳を研修IDと照合</td></tr><tr><td>必要受講率（8割等）の未達</td><td>当日署名＋管理者確認、月次ログ保存</td></tr><tr><td>出席簿・受講ログ・修了証・賃金資料の不足</td><td>§12.2 の研修IDで証拠を紐付けて保管</td></tr><tr><td>計画と実績の差異・変更手続き漏れ</td><td>変更前に窓口確認し、必要な変更手続きを実施</td></tr><tr><td>費用負担の不備（本人負担・還流）</td><td>会社名義で契約・全額支払い、還流や本人負担を排除</td></tr><tr><td>各種滞納（労働保険料・法人事業税・住民税等）</td><td>事前に納付状況を確認</td></tr><tr><td>国・都・区その他への重複申請</td><td>研修ID・対象者・時間・請求書を制度別に分離</td></tr><tr><td>研修内容が対象外（一般教養・事業説明）</td><td>職務との関連性・専門性・到達目標・評価方法を明記</td></tr><tr><td>申請前の契約・申込み・支払い</td><td>交付／計画届の受理を待ってから契約・支払いを行う</td></tr><tr><td>早期募集終了</td><td>第一弾を先行し、予算上限到達前に申請</td></tr></tbody></table></div>
+<hr>
+<h2 id="s14">14. 未確定事項と照会内容</h2>
+<ol><li><strong>アルバイト600名のうち雇用保険被保険者は何名か</strong>（週20時間以上が何名か）── 最重要。国の制度の適用範囲を決める</li><li><strong>都内事業所に常時勤務する短時間アルバイトを東京都制度の対象に含められるか</strong> ── 財団 03-5211-0391 へ確認</li><li><strong>外国人従業員は何名か。在留カード等の必要書類を準備できるか</strong> ── 品川区の助成率が2/5・上限60万円と倍になる</li><li><strong>品川区の日本人30万円枠と外国人60万円枠は別枠か、どう按分するか</strong> ── 区へ確認</li><li><strong>国・東京都の同一研修に対する併給制限の詳細</strong> ── 両事務局へ確認（本書は研修時間での住み分けを前提としている）</li><li><strong>定額制eラーニングの対象利用料・受講要件・1人当たり上限</strong> ── 労働局へ確認</li><li><strong>有期実習型訓練とキャリアアップ助成金（正社員化）の併用・調整</strong> ── 東京労働局へ確認</li><li><strong>「人への投資促進コース」「事業展開等リスキリング支援コース」が令和8年度限りか、8/3改正と経過措置</strong> ── 品川労働局へ確認</li><li><strong>「みなし大企業」該当性</strong>（大企業の出資比率）と各種滞納の有無 ── 該当・滞納すると助成率低下・不支給</li><li><strong>GビズIDプライムの取得状況／過去の助成金申請・受給状況</strong> ── 未取得なら最優先で着手</li></ol>
+<h3>14.2 窓口へ確認する質問（そのまま照会に使える形）</h3>
+<p><strong>東京しごと財団（03-5211-0391）</strong></p>
+<ol><li>都内事業所勤務の週20時間未満アルバイトを対象にできるか。</li><li>非正規雇用労働者受講加算の人数判定と証明書類は何か。</li><li>同一企業が事業内・事業外・DXを並行申請する場合の分離要件は何か。</li><li><code>hr-system</code> の操作・データ活用研修を外部委託した場合、DX対象になり得るか。</li><li>事業内スキルアップで自社講師型の研修は対象になるか、対象経費の範囲は何か。</li></ol>
+<p><strong>品川区</strong></p>
+<ol><li>日本人30万円枠と外国人60万円枠は別枠か、合算か。</li><li>日本人・外国人が混在する研修の助成額はどう計算するか。</li><li>本社と勤務地が異なる場合の対象判定はどうなるか。</li></ol>
+<p><strong>東京労働局（人材育成支援 03-6894-7072／人への投資促進等 03-5332-6926）</strong></p>
+<ol><li>国と東京都で別研修を行う場合の併給・経費分離要件は何か。</li><li>有期実習型訓練とキャリアアップ助成金正社員化コースをどう調整するか。</li><li>定額制eラーニングの対象経費・利用実績要件は何か。</li><li>2026年8月3日改正と経過措置が予定研修へどう適用されるか。</li></ol>
+<hr>
+<h2 id="s15">15. 直近の実行タスク</h2>
+<ul><li class="task"><input type="checkbox" disabled > 対象者管理表を作成する（§12 の項目）</li><li class="task"><input type="checkbox" disabled > 雇用保険加入状況と週所定労働時間を集計する</li><li class="task"><input type="checkbox" disabled > 外国人従業員数と勤務地を集計する</li><li class="task"><input type="checkbox" disabled > 東京しごと財団（03-5211-0391）へ対象者要件を確認する</li><li class="task"><input type="checkbox" disabled > 品川区へ日本人・外国人上乗せ枠の扱いを確認する</li><li class="task"><input type="checkbox" disabled > 東京労働局へ国と都の併給・有期実習型訓練を確認する</li><li class="task"><input type="checkbox" disabled > GビズIDプライムの取得状況を確認する（未取得なら申請）</li><li class="task"><input type="checkbox" disabled > 職業能力開発推進者を選任する</li><li class="task"><input type="checkbox" disabled > 事業内職業能力開発計画を作成する（既存の評価制度資料から流用可）</li><li class="task"><input type="checkbox" disabled > 9時間版と20時間版の研修カリキュラムを作成する（20項目評価の低スコア領域を反映）</li><li class="task"><input type="checkbox" disabled > 研修会社から時間割・講師経歴・見積書を取得する</li><li class="task"><input type="checkbox" disabled > 制度別・研修別の申請締切管理表を作成する</li><li class="task"><input type="checkbox" disabled > 社内共有用のHTMLレポートへの整形</li></ul>
+<hr>
+<h2 id="s16">16. 公式資料・問い合わせ先</h2>
+<h3>出典</h3>
+<ul><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/d01-1.html" target="_blank" rel="noopener">厚生労働省 人材開発支援助成金</a></li><li><a href="https://www.mhlw.go.jp/content/11800000/001687559.pdf" target="_blank" rel="noopener">令和8年度：人材育成支援コース概要（厚労省PDF）</a></li><li><a href="https://www.mhlw.go.jp/content/11800000/001687616.pdf" target="_blank" rel="noopener">令和8年度：人への投資促進コース概要（厚労省PDF）</a></li><li><a href="https://www.mhlw.go.jp/content/11600000/000807259.pdf" target="_blank" rel="noopener">人材開発支援助成金 対象労働者の要件（厚労省PDF）</a></li><li><a href="https://www.mhlw.go.jp/content/11910500/001687992.pdf" target="_blank" rel="noopener">キャリアアップ助成金のご案内（令和8年度版）厚労省PDF</a></li><li><a href="https://www.koyokankyo.shigotozaidan.or.jp/jigyo/skillup/skill-R8jigyonai.html" target="_blank" rel="noopener">令和8年度 事業内スキルアップ助成金（東京しごと財団）</a></li><li><a href="https://www.koyokankyo.shigotozaidan.or.jp/jigyo/skillup/skill-R8jigyogai.html" target="_blank" rel="noopener">令和8年度 事業外スキルアップ助成金（東京しごと財団）</a></li><li><a href="https://www.koyokankyo.shigotozaidan.or.jp/jigyo/skillup/skill-R8dx-risk.html" target="_blank" rel="noopener">令和8年度 DXリスキリング助成金（東京しごと財団）</a></li><li><a href="https://www.koyokankyo.shigotozaidan.or.jp/jigyo/skillup/skillup.html" target="_blank" rel="noopener">スキルアップ支援事業 助成金一覧（東京しごと財団）</a></li><li><a href="https://www.mics.city.shinagawa.tokyo.jp/joseikin/jinnzai/2417.html" target="_blank" rel="noopener">品川区 人材スキルアップ支援事業助成</a></li><li><a href="https://jsite.mhlw.go.jp/tokyo-roudoukyoku/hourei_seido_tetsuzuki/kakushu_joseikin/_118530/_118547_00001.html" target="_blank" rel="noopener">東京労働局：人材開発支援助成金</a></li><li><a href="https://primechange.co.jp/company/" target="_blank" rel="noopener">株式会社PRIME CHANGE：会社案内</a></li></ul>
+<h3>問い合わせ先</h3>
+<ul><li>東京しごと財団 スキルアップ助成金事務局：<strong>03-5211-0391</strong>（平日9-17時／12-13時除く）</li><li>東京労働局 人材育成支援コース：<strong>03-6894-7072</strong></li><li>東京労働局 人への投資促進・事業展開等リスキリング・教育訓練休暇関係：<strong>03-5332-6926</strong></li><li>品川区：人材スキルアップ支援事業助成の担当窓口</li></ul>
+<hr>
+<h2 id="s17">17. 更新履歴・統合元</h2>
+<p>本書は2026-08-15に並行作成された次の4資料（および原典）を統合し、同日時点の公式情報で主要条件を再確認したマスターである。今後の制度照会結果・対象者数・研修見積り・申請状況は本書へ一元的に反映する。</p>
+<ul><li><code>docs/strategy/20260815_人材育成助成金_調査まとめ.md</code></li><li><code>docs/strategy/20260815_人材育成助成金_統合最新版.md</code></li><li><code>docs/strategy/20260815_人材育成助成金_活用計画_統合版.md</code></li><li><code>docs/strategy/20260815_人材育成助成金_最強版.md</code></li><li>原典: <code>~/Documents/New project/primechange_human_resources_development_subsidy_plan.md</code></li></ul>
+<p>統合時の主な整理：</p>
+<ul><li>経営判断サマリー（4系統A〜D）と使い分けの7順序を先頭に集約（§1）</li><li>制度選択ルールを時間・対象者・目的の3軸で整理（§3.4）</li><li>制度別の完全な詳細テーブル（§4.3）と一覧・上限額（§4.1/4.2）を両立</li><li>対象者別研修・研修体系4層・推奨カリキュラム案（9時間・20時間）を追加（§5.6/5.7）</li><li>90日実行計画・申請統制（研修ID一元管理）を追加（§8.3・§12.2）</li><li>不支給リスクを「リスク→予防策」テーブル化（§13）、窓口別の確認質問を整理（§14.2）</li><li>国は雇用保険被保険者、東京都は都内事業所勤務の従業員という対象者要件の違いを明確化（§3）</li><li>「みなし大企業」該当性・各種滞納の除外要件を適格性判定（§2.2）と照会事項（§14）に追加</li><li>2026年5月14日の様式第28号、2026年8月3日の様式改正を反映（§11・§4.3⑧）</li><li>未確認事項は断定せず、所管窓口への照会事項として分離（§14）</li></ul>
+<blockquote><p>本書は申請可否や支給を保証するものではない。助成金の要件・金額は年度途中に改正される場合がある。研修の契約・申込み・開始前に、最新版の募集要項・支給要領・申請様式を確認し、所管窓口（東京しごと財団 03-5211-0391／東京労働局／品川区）へ個別相談すること。</p></blockquote>
+    </main>
+  </div>
+  <div class="footer">本書は社内検討用の統合整理であり、支給を保証するものではありません。申請前に最新の募集要項・支給要領を確認し、所管窓口へ個別相談してください。</div>
+</div>
+<button class="top" onclick="scrollTo({top:0,behavior:'smooth'})" aria-label="トップへ">↑</button>
+</body>
+</html>

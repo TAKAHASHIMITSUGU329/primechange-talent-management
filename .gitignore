@@ -8,5 +8,12 @@
 !/index.html
 !/performance-appraisal-theories.html
 !/hr-evaluation-development-plan.html
+!/hr-system.html
 !/tokyo-bento-labo-visit-report.html
 !/tokyo-bento-labo-visit-report-kutsuzawa.html
+
+# 人材育成助成金レポート（会社情報を含むが、利用者の明示判断で公開）
+# ネストパスは親ディレクトリも順に許可する必要がある
+!/docs
+!/docs/strategy
+!/docs/strategy/human-resources-subsidy-plan-2026.html
