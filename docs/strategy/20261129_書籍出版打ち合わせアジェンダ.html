@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>書籍出版 打ち合わせアジェンダ｜2026.11.30</title>
+<style>
+:root{
+  --ink:#18243a;--muted:#66738a;--line:#e4eaf1;--paper:#f5f7fa;--white:#fff;
+  --navy:#193354;--blue:#315f91;--teal:#248b88;--amber:#b87325;--soft-blue:#edf4fb;--soft-teal:#edf8f6;
+  --shadow:0 18px 50px rgba(25,51,84,.08);--radius:22px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.75}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:32px 22px 64px}
+.hero{position:relative;overflow:hidden;border-radius:28px;padding:42px 44px 40px;color:#fff;background:linear-gradient(125deg,#172d49 0%,#21486c 60%,#297e83 100%);box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:350px;height:350px;right:-115px;top:-155px;border:1px solid rgba(255,255,255,.17);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#b9d8e5;font-weight:700}
+h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.2;letter-spacing:.02em;margin:12px 0 14px;max-width:700px}
+.hero p{margin:0;color:#e3edf5;max-width:680px;font-size:1.02rem}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.pill{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;font-size:.8rem}
+.section{margin-top:34px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:0 2px 14px}
+.section-head h2{font-size:1.25rem;line-height:1.3;margin:0;letter-spacing:.02em}
+.kicker{color:var(--muted);font-size:.83rem}
+.notice{display:flex;gap:14px;align-items:flex-start;border:1px solid #f1d9b4;background:#fff9ef;border-radius:16px;padding:16px 18px;color:#754c1c}
+.notice strong{display:block;color:#674313;margin-bottom:2px}.notice .icon{font-size:1.2rem;line-height:1.5}
+.timeline{display:grid;gap:16px}
+.meeting{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.meeting-top{display:grid;grid-template-columns:138px 1fr;gap:22px;padding:24px 26px 20px}
+.time{border-radius:16px;background:var(--soft-blue);padding:13px 12px;text-align:center;align-self:start;color:var(--navy)}
+.meeting:nth-child(2) .time{background:var(--soft-teal);color:#176b68}
+.time .date{display:block;font-size:.76rem;font-weight:700;opacity:.78}
+.time .hours{display:block;font-size:1.18rem;font-weight:800;line-height:1.3;margin-top:4px;white-space:nowrap}
+.company-label{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.05em;color:var(--blue);background:var(--soft-blue);padding:3px 9px;border-radius:999px}
+.meeting:nth-child(2) .company-label{color:#176b68;background:var(--soft-teal)}
+.meeting h3{font-size:1.35rem;line-height:1.35;margin:9px 0 6px}
+.sub{color:var(--muted);font-size:.9rem;margin:0}
+.meeting-body{border-top:1px solid var(--line);padding:20px 26px 24px}
+.meeting-body h4{font-size:.89rem;margin:0 0 8px;color:var(--navy)}
+.meeting-body p{margin:0 0 15px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+.chip{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:4px 9px;background:#fbfcfe;color:#46556b}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+ul{margin:0;padding-left:1.2em}
+li{margin:.28em 0}
+.agenda{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:12px}
+.agenda-step{background:#f7f9fc;border:1px solid var(--line);border-radius:13px;padding:11px 12px}
+.agenda-step b{display:block;font-size:.76rem;color:var(--blue);margin-bottom:3px}
+.agenda-step span{display:block;font-size:.79rem;line-height:1.5;color:#3a4960}
+.fee{border-radius:14px;padding:13px 15px;background:#f7f9fc;border:1px solid var(--line);font-size:.88rem}
+.fee strong{font-size:1rem}
+.resource-link{display:inline-flex;align-items:center;gap:7px;border-radius:10px;background:var(--navy);color:#fff;padding:9px 13px;font-size:.84rem;font-weight:700;margin-top:8px}
+.resource-link:hover{background:#28527b;color:#fff;text-decoration:none}
+.small{font-size:.78rem;color:var(--muted)}
+.pdf-preview{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:#f8fafc;overflow:hidden}
+.pdf-preview summary{cursor:pointer;padding:10px 13px;color:var(--navy);font-size:.84rem;font-weight:700}
+.pdf-preview iframe{display:block;width:100%;height:min(72vh,720px);border:0;border-top:1px solid var(--line);background:#e9eef4}
+.decision{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 10px;font-size:1rem}
+.panel ul{font-size:.9rem}
+.score{width:100%;border-collapse:collapse;font-size:.82rem}
+.score td{border-top:1px solid var(--line);padding:7px 4px}
+.score td:last-child{text-align:right;font-weight:700;color:var(--navy);white-space:nowrap}
+.footer{margin:30px 4px 0;color:var(--muted);font-size:.78rem}
+@media(max-width:720px){
+  .wrap{padding:16px 12px 40px}.hero{padding:30px 24px;border-radius:22px}
+  .meeting-top{grid-template-columns:1fr;gap:13px;padding:19px 18px 16px}
+  .time{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:10px 13px}
+  .time .hours{margin:0;font-size:1rem}.meeting-body{padding:18px}
+  .cols,.decision{grid-template-columns:1fr}.agenda{grid-template-columns:1fr 1fr}
+  .pdf-preview iframe{height:62vh}
+}
+@media print{
+ body{background:#fff}.wrap{max-width:none;padding:0}.hero,.meeting,.panel{box-shadow:none}
+ .hero{border-radius:0}.section{break-inside:avoid}.meeting{break-inside:avoid}
+ a{color:inherit;text-decoration:none}.resource-link{border:1px solid #888;background:#fff;color:#18243a}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Meeting briefing · Monday, November 30</div>
+    <h1>書籍出版の打ち合わせ<br>アジェンダ</h1>
+    <p>春野社長の経験を、読者に届き、事業にも活きる一冊にできるか。2社の提案を同じ視点で聞き、次の判断に必要な情報を持ち帰ります。</p>
+    <div class="hero-meta">
+      <span class="pill">2026年11月30日（月）</span>
+      <span class="pill">13:00–15:00</span>
+      <span class="pill">幻冬舎MC → クロスメディア</span>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="notice">
+      <div class="icon">⏱</div>
+      <div><strong>2件連続のため、会議URLの切り替えに注意</strong>
+        幻冬舎は13:00–14:00、クロスメディアは14:00–15:00です。間に空き時間がありません。面談終了後は別のMeetリンクへ移動してください。
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>本日のゴール</h2><span class="kicker">契約判断ではなく、比較できる提案を集める</span></div>
+    <div class="panel">
+      <ul>
+        <li>春野社長の出版目的に合う<strong>企画・読者像</strong>を各社から聞く。</li>
+        <li><strong>総投資額</strong>、含まれる支援、追加費用、著者・社内の工数を明らかにする。</li>
+        <li>出版後に読者を問い合わせ・商談・採用などへつなぐ<strong>具体的な導線と測定方法</strong>を確認する。</li>
+        <li>両社に同じ条件での書面提案を依頼し、12月7日のダイヤモンド社面談後に比較する。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>面談アジェンダ</h2><span class="kicker">各社60分</span></div>
+    <div class="timeline">
+      <article class="meeting">
+        <div class="meeting-top">
+          <div class="time"><span class="date">11月30日（月）</span><span class="hours">13:00–14:00</span></div>
+          <div>
+            <span class="company-label">MEETING 01</span>
+            <h3>幻冬舎メディアコンサルティング</h3>
+            <p class="sub">担当：小野 浩平さん　／　参加予定：春野社長・高橋さん</p>
+            <div class="chips"><span class="chip">Google Meet</span><span class="chip">ブランド・著者認知</span><span class="chip">制作目安：約12か月</span></div>
+            <a class="resource-link" href="https://meet.google.com/zqc-ceou-ktc" target="_blank" rel="noopener">会議に参加 ↗</a>
+          </div>
+        </div>
+        <div class="meeting-body">
+          <div class="cols">
+            <div>
+              <h4>相談の背景</h4>
+              <p>春野社長の知名度・経営者ブランドを高めるため、経営哲学、これまでの挑戦、事業への思いを本にする相談です。</p>
+              <h4>資料から分かる支援</h4>
+              <ul>
+                <li>企画・取材・編集・執筆を一貫支援</li>
+                <li>書店・電子書籍での流通、Web記事などの販促案</li>
+                <li>一部広告・動画等は別途見積もり</li>
+              </ul>
+            </div>
+            <div>
+              <h4>必ず確認すること</h4>
+              <ul>
+                <li>春野社長向けの本の企画、読者、読後の行動</li>
+                <li>制作費と販促費を分けた総額・追加費用</li>
+                <li>社長・社内に必要な取材時間と確認作業</li>
+                <li>出版後の成果指標と報告方法</li>
+              </ul>
+              <a class="resource-link" href="./attachments/gentosha_enterprise_publishing_proposal_2026-11-17.pdf" target="_blank" rel="noopener">添付PDFを開く ↗</a>
+              <p class="small">添付：企業出版のご提案_幻冬舎メディアコンサルティング2026NOV17.pdf</p>
+              <details class="pdf-preview">
+                <summary>このページ内でPDFをプレビュー</summary>
+                <iframe src="./attachments/gentosha_enterprise_publishing_proposal_2026-11-17.pdf#view=FitH" title="幻冬舎メディアコンサルティング 企業出版提案資料"></iframe>
+              </details>
+            </div>
+          </div>
+          <h4 style="margin-top:18px">60分の進行案</h4>
+          <div class="agenda">
+            <div class="agenda-step"><b>0–5分</b><span>目的・読者・期待する行動を共有</span></div>
+            <div class="agenda-step"><b>5–20分</b><span>企画仮説・類似事例を確認</span></div>
+            <div class="agenda-step"><b>20–35分</b><span>制作工程・著者の関与を確認</span></div>
+            <div class="agenda-step"><b>35–50分</b><span>費用・販促・効果測定を確認</span></div>
+            <div class="agenda-step"><b>50–60分</b><span>書面提案・次の期限を決める</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="meeting">
+        <div class="meeting-top">
+          <div class="time"><span class="date">11月30日（月）</span><span class="hours">14:00–15:00</span></div>
+          <div>
+            <span class="company-label">MEETING 02</span>
+            <h3>クロスメディア・マーケティング</h3>
+            <p class="sub">担当：伊藤 誠一さん（法人事業部長）</p>
+            <div class="chips"><span class="chip">Google Meet</span><span class="chip">出版＋販促</span><span class="chip">制作目安：6〜8か月</span></div>
+            <a class="resource-link" href="https://meet.google.com/cad-wptr-zme" target="_blank" rel="noopener">会議に参加 ↗</a>
+          </div>
+        </div>
+        <div class="meeting-body">
+          <div class="cols">
+            <div>
+              <h4>資料の費用目安（税別）</h4>
+              <div class="fee"><strong>制作 550万〜780万円</strong><br>販促の年間契約は月額30万円〜。12か月契約を加える場合、単純合算で最低910万〜1,140万円。広告費・追加施策等は別途確認。</div>
+              <h4 style="margin-top:14px">資料から分かる支援</h4>
+              <ul>
+                <li>編集とマーケティングの2チームが支援</li>
+                <li>PR、Amazon広告、動画、Podcast等を提案</li>
+                <li>プランによって著者の原稿準備範囲が異なる</li>
+              </ul>
+            </div>
+            <div>
+              <h4>必ず確認すること</h4>
+              <ul>
+                <li>目的に合うプランと、各プランの具体的な差</li>
+                <li>月額販促に含む施策・広告費・追加料金</li>
+                <li>初版、著者納品分、在庫・重版の条件</li>
+                <li>近い業界・目的の事例と成果の測り方</li>
+              </ul>
+              <a class="resource-link" href="./attachments/crossmedia_enterprise_publishing_overview.pdf" target="_blank" rel="noopener">添付PDFを開く ↗</a>
+              <p class="small">添付：【クロスメディア】企業出版基本資料（概要）.pdf</p>
+              <details class="pdf-preview">
+                <summary>このページ内でPDFをプレビュー</summary>
+                <iframe src="./attachments/crossmedia_enterprise_publishing_overview.pdf#view=FitH" title="クロスメディア 企業出版基本資料"></iframe>
+              </details>
+            </div>
+          </div>
+          <h4 style="margin-top:18px">60分の進行案</h4>
+          <div class="agenda">
+            <div class="agenda-step"><b>0–5分</b><span>目的・読者・期待する行動を共有</span></div>
+            <div class="agenda-step"><b>5–20分</b><span>企画仮説・類似事例を確認</span></div>
+            <div class="agenda-step"><b>20–35分</b><span>制作工程・著者の関与を確認</span></div>
+            <div class="agenda-step"><b>35–50分</b><span>総額・販促・成果測定を確認</span></div>
+            <div class="agenda-step"><b>50–60分</b><span>書面提案・次の期限を決める</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>次回の面談｜ダイヤモンド社</h2><span class="kicker">12月7日（月）13:00–14:00</span></div>
+    <article class="meeting">
+      <div class="meeting-top">
+        <div class="time"><span class="date">12月7日（月）</span><span class="hours">13:00–14:00</span></div>
+        <div>
+          <span class="company-label">MEETING 03</span>
+          <h3>ダイヤモンド社｜ブランディング出版編集部</h3>
+          <p class="sub">担当：田村 淳一さん　／　企業出版についての初回相談</p>
+          <div class="chips"><span class="chip">Zoom</span><span class="chip">知名度・ブランド向上</span><span class="chip">事前資料：2026年7月版</span></div>
+          <a class="resource-link" href="https://zoom.us/j/91895540053?pwd=tokEdbgnnBi7wewGBS3QiYn64fbTaM.1" target="_blank" rel="noopener">Zoomに参加 ↗</a>
+        </div>
+      </div>
+      <div class="meeting-body">
+        <div class="cols">
+          <div>
+            <h4>資料の仕様・費用目安</h4>
+            <ul>
+              <li>200ページ前後、初版3,000部、著者献本100部の想定</li>
+              <li>紀伊國屋書店KINOビジョンへの2週間掲出、Amazon商品ページへの画像掲載</li>
+            </ul>
+            <div class="fee" style="margin-top:12px"><strong>900万円〜（税別）</strong><br>申込時と完成時の2回払い。契約前審査があり、審査結果によって受託できない場合があります。</div>
+          </div>
+          <div>
+            <h4>面談で確認すること</h4>
+            <ul>
+              <li>費用に含まれる制作・流通・販促と、追加費用</li>
+              <li>春野社長向けの企画、読者、出版後の行動導線</li>
+              <li>取材・原稿確認などに必要な社長・社内の工数</li>
+              <li>審査、契約、権利、在庫・重版の条件</li>
+            </ul>
+            <a class="resource-link" href="./attachments/diamond_enterprise_publishing_guide_2026-07.pdf" target="_blank" rel="noopener">事前資料PDFを開く ↗</a>
+            <p class="small">添付資料：ダイヤモンド社_企業出版案内資料_202607.pdf</p>
+            <details class="pdf-preview">
+              <summary>このページ内でPDFをプレビュー</summary>
+              <iframe src="./attachments/diamond_enterprise_publishing_guide_2026-07.pdf#view=FitH" title="ダイヤモンド社 企業出版案内資料"></iframe>
+            </details>
+          </div>
+        </div>
+        <h4 style="margin-top:18px">60分の進行案</h4>
+        <div class="agenda">
+          <div class="agenda-step"><b>0–5分</b><span>目的・読者・期待する行動を共有</span></div>
+          <div class="agenda-step"><b>5–20分</b><span>企画仮説・類似事例を確認</span></div>
+          <div class="agenda-step"><b>20–35分</b><span>仕様・審査・制作工程を確認</span></div>
+          <div class="agenda-step"><b>35–50分</b><span>総額・販促範囲・成果導線を確認</span></div>
+          <div class="agenda-step"><b>50–60分</b><span>追加提案・見積もりの期限を決める</span></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>判断の軸</h2><span class="kicker">資料の見栄えや部数だけで決めない</span></div>
+    <div class="decision">
+      <div class="panel">
+        <h3>提案を同じ基準で評価</h3>
+        <table class="score">
+          <tr><td>経営目的と企画の適合</td><td>30点</td></tr>
+          <tr><td>独自性・読者にとっての価値</td><td>20点</td></tr>
+          <tr><td>出版後の活用・成果導線</td><td>20点</td></tr>
+          <tr><td>総額・費用対効果</td><td>15点</td></tr>
+          <tr><td>制作期間・社内工数</td><td>10点</td></tr>
+          <tr><td>契約・権利・在庫リスク</td><td>5点</td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3>面談の最後に依頼するもの</h3>
+        <ul>
+          <li>春野社長向け企画案</li>
+          <li>費用内訳・追加費用一覧</li>
+          <li>工程表・必要な社内工数</li>
+          <li>販促範囲・KPI・報告方法</li>
+          <li>契約条件・権利・在庫条件</li>
+        </ul>
+        <p class="small" style="margin:12px 0 0">書面で条件を揃え、12月7日のダイヤモンド社面談後に比較。明日は発注を決めず、必要な情報を持ち帰ります。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>面談前に共有する一言</h2><span class="kicker">冒頭5分で伝える要点</span></div>
+    <div class="panel" style="background:linear-gradient(135deg,#fff 0%,#f1f7fb 100%)">
+      <p style="font-size:1.05rem;margin:0">「春野社長の経営者としての知名度・ブランド向上を軸に考えています。ホテル業界の読者に役立つテーマにし、出版後は認知だけでなく、問い合わせ・商談・採用などの行動につなげたいです。目的に合う企画、費用総額、必要な社内工数、成果の測り方を具体的にご提案ください。」</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>面談後のメモ</h2><span class="kicker">各社5分で記録</span></div>
+    <div class="panel">
+      <div class="cols">
+        <div><h4>幻冬舎</h4><ul><li>企画の魅力：</li><li>総額・含まれる範囲：</li><li>未回答／次の対応：</li></ul></div>
+        <div><h4>クロスメディア</h4><ul><li>企画の魅力：</li><li>総額・含まれる範囲：</li><li>未回答／次の対応：</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    情報はGmail・春野さんとのSlack・各社の事前資料に基づく準備用メモです。費用と実績は各社資料の記載であり、最新条件・個別見積もり・成果の保証は面談で確認してください。
+  </footer>
+</main>
+</body>
+</html>
