@@ -54,6 +54,16 @@ li{margin:.28em 0}
 .agenda-step span{display:block;font-size:.79rem;line-height:1.5;color:#3a4960}
 .fee{border-radius:14px;padding:13px 15px;background:#f7f9fc;border:1px solid var(--line);font-size:.88rem}
 .fee strong{font-size:1rem}
+.follow-up{margin-top:22px;padding:20px;border:1px solid #cfe4e2;border-radius:18px;background:linear-gradient(135deg,#f2fbf9,#fff)}
+.follow-up-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.follow-up h4{margin:0;color:#176b68}
+.follow-up>p{margin:0 0 14px;font-size:.92rem}
+.material-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.material-card{padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.material-card h5{margin:7px 0;font-size:1rem;color:var(--navy)}
+.material-card p{margin:0;font-size:.9rem;color:#46556b}
+.material-meta{font-size:.82rem;font-weight:700;color:var(--muted)}
+.follow-up .small{margin-top:12px}
 .resource-link{display:inline-flex;align-items:center;gap:7px;border-radius:10px;background:var(--navy);color:#fff;padding:9px 13px;font-size:.84rem;font-weight:700;margin-top:8px}
 .resource-link:hover{background:#28527b;color:#fff;text-decoration:none}
 .small{font-size:.78rem;color:var(--muted)}
@@ -73,7 +83,7 @@ li{margin:.28em 0}
   .meeting-top{grid-template-columns:1fr;gap:13px;padding:19px 18px 16px}
   .time{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:10px 13px}
   .time .hours{margin:0;font-size:1rem}.meeting-body{padding:18px}
-  .cols,.decision{grid-template-columns:1fr}.agenda{grid-template-columns:1fr 1fr}
+  .cols,.decision,.material-grid{grid-template-columns:1fr}.agenda{grid-template-columns:1fr 1fr}
   .pdf-preview iframe{height:62vh}
 }
 @media print{
@@ -167,6 +177,36 @@ li{margin:.28em 0}
             <div class="agenda-step"><b>35–50分</b><span>費用・販促・効果測定を確認</span></div>
             <div class="agenda-step"><b>50–60分</b><span>書面提案・次の期限を決める</span></div>
           </div>
+          <section class="follow-up" aria-labelledby="gentosha-follow-up-title">
+            <div class="follow-up-head">
+              <h4 id="gentosha-follow-up-title">面談後に受領した追加資料</h4>
+              <span class="chip">2026年12月1日</span>
+            </div>
+            <p>幻冬舎MCから、企業出版の概要資料と出版事例集を受領。次回は、当社の目的に合う施策と推奨プランを具体案として提示いただくよう依頼します。</p>
+            <div class="material-grid">
+              <article class="material-card">
+                <div class="material-meta">24ページ｜企業出版の提案資料</div>
+                <h5>企業出版のご提案（2026年11月4日版）</h5>
+                <p>企業出版の考え方、制作・流通・プロモーションの支援内容と一般事例を整理した概要資料です。</p>
+                <a class="resource-link" href="./attachments/gentosha_enterprise_publishing_proposal_2026-11-04.pdf" target="_blank" rel="noopener">追加資料PDFを開く ↗</a>
+                <details class="pdf-preview">
+                  <summary>このページ内でPDFをプレビュー</summary>
+                  <iframe src="./attachments/gentosha_enterprise_publishing_proposal_2026-11-04.pdf#view=FitH" title="幻冬舎MC 企業出版のご提案"></iframe>
+                </details>
+              </article>
+              <article class="material-card">
+                <div class="material-meta">72ページ｜企業ブランディングの出版事例</div>
+                <h5>企業ブランディング出版事例集</h5>
+                <p>各社の出版目的、企画・流通・販促の施策、出版後の成果をまとめた事例資料です。</p>
+                <a class="resource-link" href="./attachments/gentosha_enterprise_branding_cases.pdf" target="_blank" rel="noopener">追加資料PDFを開く ↗</a>
+                <details class="pdf-preview">
+                  <summary>このページ内でPDFをプレビュー</summary>
+                  <iframe src="./attachments/gentosha_enterprise_branding_cases.pdf#view=FitH" title="幻冬舎MC 企業ブランディング出版事例"></iframe>
+                </details>
+              </article>
+            </div>
+            <p class="small">事例の数値は各社の個別実績です。春野社長・当社の目的に適用できるか、前提条件と測定方法を個別提案で確認します。</p>
+          </section>
         </div>
       </article>
 
